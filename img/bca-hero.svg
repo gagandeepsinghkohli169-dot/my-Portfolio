@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1f5e"/><stop offset="1" stop-color="#0E1B4D"/></linearGradient>
+</defs>
+<rect width="400" height="520" fill="url(#bg)"/>
+<g fill="#fff">
+<circle cx="50" cy="60" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="340" cy="90" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="120" cy="30" r="1.5"><animate attributeName="opacity" values="1;.1;1" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="300" cy="40" r="1.5"><animate attributeName="opacity" values=".1;1;.1" dur="1.8s" repeatCount="indefinite"/></circle>
+</g>
+<circle cx="320" cy="70" r="28" fill="#FFB627"><animate attributeName="r" values="28;31;28" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="332" cy="62" r="24" fill="#1b1f5e"/>
+<g>
+<rect x="45" y="150" width="310" height="230" rx="14" fill="#0b1236" stroke="#5B93FF" stroke-width="3"/>
+<rect x="45" y="150" width="310" height="32" rx="14" fill="#1E40D8"/>
+<circle cx="68" cy="166" r="6" fill="#ff5f56"/><circle cx="88" cy="166" r="6" fill="#ffbd2e"/><circle cx="108" cy="166" r="6" fill="#27c93f"/>
+<g font-family="monospace" font-size="15" fill="#9fb4ff">
+<text x="65" y="215" fill="#FFB627">&lt;section&gt;</text>
+<text x="85" y="240" fill="#0E9F9A">&lt;h1&gt;<tspan fill="#fff">Hello!</tspan>&lt;/h1&gt;</text>
+<text x="85" y="265" fill="#5B93FF">.card { }</text>
+<text x="85" y="290" fill="#fff">display: flex;</text>
+<text x="65" y="315" fill="#FFB627">&lt;/section&gt;</text>
+<rect x="65" y="328" width="10" height="18" fill="#FFB627"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+</g>
+<g font-family="monospace" font-weight="bold" font-size="34" fill="#0E9F9A">
+<text x="30" y="440">{ }<animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="3s" repeatCount="indefinite"/></text>
+<text x="170" y="470" fill="#FFB627">&lt;/&gt;<animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="3.5s" repeatCount="indefinite"/></text>
+<text x="300" y="440" fill="#5B93FF">( )<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="4s" repeatCount="indefinite"/></text>
+</g>
+</svg>
