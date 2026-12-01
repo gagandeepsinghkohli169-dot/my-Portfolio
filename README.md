@@ -2,7 +2,7 @@
 
 A responsive, single-page personal portfolio website built with **HTML5**, **CSS3** and Font Awesome. It showcases my skills, learning journey, assignments and contact details as a first-year BCA student.
 
-🔗 **Live Website:** [View_]https://github.com/gagandeepsinghkohli169-dot/my-Portfolio.git
+🔗 **Live Website:** [View_]https://gagandeepsinghkohli169-dot.github.io/my-Portfolio/
 
 
 ---
